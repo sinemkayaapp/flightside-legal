@@ -71,7 +71,7 @@
 </ul>
 
 <h2>10. Finding a flight by its number (off in this version)</h2>
-<p>This feature is turned off in the current version. If it is turned on in a later version: when you search, the flight number and date are sent through our own relay server (on Cloudflare) to a flight data provider, which returns the times and route. The relay does not write your search to a log. Before departure, the app may ask again for the same flight to pick up a delay. No other data is sent. This policy will be updated before the feature is turned on.</p>
+<p>This feature is turned off in the current version. If it is turned on in a later version: when you search, the flight number and date are sent through our own relay server (on Cloudflare) to a flight data provider, which returns the times and route. The relay does not write your search or your IP address to a log. To limit the number of searches per day, it keeps a short-lived counter under a one-way scrambled form of your IP address that changes every day. Before departure, the app may ask again for the same flight to pick up a delay. No other data is sent. This policy will be updated before the feature is turned on.</p>
 
 <h2>11. Permissions</h2>
 <ul>
